@@ -13,7 +13,8 @@
 | 8 Custom detector | [08A](notebooks/08A_Custom_Faster_RCNN.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/08A_Custom_Faster_RCNN.ipynb) |
 | 8 Pretrained detector | [08B](notebooks/08B_Pretrained_Detection.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/08B_Pretrained_Detection.ipynb) |
 | 9 SSD and YOLO | [09](notebooks/09_SSD_YOLO.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/09_SSD_YOLO.ipynb) |
-
+| 14 Simple RNN for Named Entity
+Recognition | [14](notebooks/Tutorial_14_A.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/Tutorial_14_A.ipynb) |
 
 
 
