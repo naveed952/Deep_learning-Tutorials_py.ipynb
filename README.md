@@ -14,6 +14,7 @@
 | 8 Pretrained detector | [08B](notebooks/08B_Pretrained_Detection.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/08B_Pretrained_Detection.ipynb) |
 | 9 SSD and YOLO | [09](notebooks/09_SSD_YOLO.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/09_SSD_YOLO.ipynb) |
 | 14A RNN for Named Entity Recognition | [14A](notebooks/Tutorial_14_A.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/Tutorial_14_A.ipynb) |
+| 14B RNN for Translation | [14B](notebooks/Tutorial_14_B.ipynb) | [Open](https://colab.research.google.com/github/naveed952/Deep_learning-Tutorials_py.ipynb/blob/main/notebooks/Tutorial_14_B.ipynb) |
 
 
 
